@@ -8,7 +8,7 @@
 
 ## Über mich
 
-Ich bringe über 15 Jahre Berufserfahrung aus dem Automotive-Umfeld mit, insbesondere aus Softwareentwicklungsprojekten, Fehlermanagement und der Zusammenarbeit in interdisziplinären Teams.
+Aus dem Automotive-Umfeld bringe ich langjährige Erfahrung in der technischen Projektkoordination, im Fehlermanagement und im Reporting mit. Ich habe in Softwareentwicklungsprojekten mit interdisziplinären Teams zusammengearbeitet.
 
 Aktuell erweitere ich meine Kompetenzen im Rahmen einer Data-Analytics-Weiterbildung bei Masterschool. Meine Schwerpunkte liegen auf SQL, Datenmodellierung, Data Warehousing, Datenqualität und Business Intelligence.
 
@@ -20,6 +20,7 @@ Mein Ziel ist es, Daten in verständliche Analysen und fundierte Entscheidungsgr
 - **Data Warehousing:** Star Schema, ETL, Slowly Changing Dimensions (SCD), Datenqualitätsprüfungen
 - **Business Intelligence:** Power BI, Power Query, DAX, Dashboard-Entwicklung
 - **Python & Datenanalyse:** Python, Pandas, explorative Datenanalyse, Visualisierung
+- **Statistik & A/B-Testing:** Hypothesentests, Konfidenzintervalle, Effektgrößen und Versuchsplanung
 - **Weitere Tools:** Databricks, Google Sheets, GitHub
 
 ## Ausgewählte Projekte
@@ -42,9 +43,18 @@ Konzeption eines Data Warehouses mit Star Schema, ETL-Prozessen und Historisieru
 **Technologien:** PostgreSQL, SQL, Databricks, ETL  
 **Projektbewertung:** 100/100 Punkte
 
-### 3. Sales Dashboard 2024 – Power BI
+### 3. Solace Health Clinics – Statistik und A/B-Testing
 
-[Projekt auf GitHub ansehen](https://github.com/jescojoachimschnebel/Sales-Dashboard-2024?utm_source=chatgpt.com)
+[Projekt auf GitHub ansehen](https://github.com/jescojoachimschnebel/solace-health-statistics-portfolio)
+
+Datenqualitätsprüfung für 1.209 erfasste Klinikbesuche, statistischer Vergleich der Wartezeiten und Überarbeitung eines geplanten SMS-A/B-Tests. Der Standortvergleich ergab für Riverside im Mittel 8,54 Minuten längere Wartezeiten als für Downtown.
+
+**Methoden und Werkzeuge:** Python, explorative Datenanalyse, Welch-t-Test, Konfidenzintervalle und Versuchsplanung  
+**Projektbewertung:** 94/100 Punkte
+
+### 4. Sales Dashboard 2024 – Power BI
+
+[Projekt auf GitHub ansehen](https://github.com/jescojoachimschnebel/Sales-Dashboard-2024)
 
 Entwicklung eines interaktiven Management-Dashboards zur Analyse von Umsatzentwicklungen, Produktgruppen und regionalen Vertriebskennzahlen.
 
@@ -52,7 +62,7 @@ Datenbereinigung mit Power Query, Aufbau eines Sternschemas und Entwicklung dyna
 
 **Technologien:** Power BI, Power Query, DAX, Datenmodellierung
 
-### 4. Unicorn SQL Analysis
+### 5. Unicorn SQL Analysis
 
 [Projekt auf GitHub ansehen](https://github.com/jescojoachimschnebel/unicorn-sql-analysis)
 
@@ -61,9 +71,9 @@ Analyse von Geschäftsdaten mit PostgreSQL. Untersuchung von Umsatzentwicklung, 
 **Technologien:** PostgreSQL, SQL, Datenanalyse  
 **Projektbewertung:** 95/100 Punkte
 
-### 5. PeakFlow – Umsatzentwicklung Q1 2025
+### 6. PeakFlow – Umsatzentwicklung Q1 2025
 
-[Projekt auf GitHub ansehen](https://github.com/jescojoachimschnebel/PeakFlow-Umsatzanalyse-Q1-2025?utm_source=chatgpt.com)
+[Projekt auf GitHub ansehen](https://github.com/jescojoachimschnebel/PeakFlow-Umsatzanalyse-Q1-2025)
 
 Analyse von Verkaufsdaten zur Untersuchung der Umsatzentwicklung im ersten Quartal 2025.
 
@@ -71,7 +81,7 @@ Aufbereitung und Auswertung der Daten mit Google Sheets, Berechnung relevanter K
 
 **Technologien:** Google Sheets, Datenbereinigung, KPI-Analyse, Datenvisualisierung
 
-### 6. Health Data Explorer – Python
+### 7. Health Data Explorer – Python
 
 [Projekt auf GitHub ansehen](https://github.com/jescojoachimschnebel/health-data-explorer)
 
