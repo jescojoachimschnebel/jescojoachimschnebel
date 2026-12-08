@@ -85,7 +85,9 @@ Aufbereitung und Auswertung der Daten mit Google Sheets, Berechnung relevanter K
 
 [Projekt auf GitHub ansehen](https://github.com/jescojoachimschnebel/health-data-explorer)
 
-Explorative Datenanalyse eines Gesundheitsdatensatzes mit rund 50.000 Datensätzen. Datenbereinigung, statistische Auswertungen, Gruppenvergleiche und Visualisierungen.
+Explorative Datenanalyse von rund 50.000 Gesundheitsdatensätzen mit Python. Die Auswertung vergleicht BMI-Kategorien nach Alter, Geschlecht und Aktivitätsniveau und visualisiert die Gruppenunterschiede.
+
+**Beispielbefund.** Im untersuchten Datensatz lag der Anteil mit Übergewicht oder Adipositas bei 27,45 % in der Gruppe mit sitzendem Aktivitätsniveau und bei 21,39 % in der sehr aktiven Gruppe. Der Unterschied betrug 6,06 Prozentpunkte. Ein vollständiger Notebook-Neulauf bestätigte die Kennzahlen.
 
 **Technologien:** Python, Pandas, Seaborn, Jupyter Notebook  
 **Projektbewertung:** 95/100 Punkte
