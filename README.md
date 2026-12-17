@@ -107,5 +107,4 @@ Darüber hinaus bin ich offen für geeignete Hybridpositionen in weiteren Region
 
 ## Kontakt
 
-- [LinkedIn](https://www.linkedin.com/in/jesco-joachim-schnebel)
-- [GitHub](https://github.com/jescojoachimschnebel)
+- [LinkedIn](https://www.linkedin.com/in/jesco-joachim-schnebel); - [GitHub](https://github.com/jescojoachimschnebel)
