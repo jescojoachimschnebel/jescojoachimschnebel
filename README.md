@@ -23,6 +23,20 @@ Mein Ziel ist es, Daten in verständliche Analysen und fundierte Entscheidungsgr
 - **Statistik & A/B-Testing:** Hypothesentests, Konfidenzintervalle, Effektgrößen und Versuchsplanung
 - **Weitere Tools:** Databricks, Google Sheets, GitHub
 
+## Projektübersicht
+
+| Projekt | Fragestellung |
+|---|---|
+| [PeakFlow · Power BI](https://github.com/jescojoachimschnebel/jescojoachimschnebel/tree/main/projekte/peakflow-power-bi) | Wie stimmen 305 Bestellungen und 321.150 USD Umsatz mit den Quelldaten überein? |
+| [Solace Health · Machine Learning](https://github.com/jescojoachimschnebel/jescojoachimschnebel/tree/main/projekte/solace-machine-learning) | Wie verändert die Entscheidungsschwelle das Verhältnis von erkannten Ausfällen zu Fehlalarmen? |
+| [Solace Health · Statistik und A/B-Test](https://github.com/jescojoachimschnebel/solace-health-statistics-portfolio) | Wie lässt sich die Wirkung einer SMS-Erinnerung testen? |
+| [BrewFlow Coffee Co. · ETL](https://github.com/jescojoachimschnebel/BrewFlow-Coffee-Co) | Wie bleiben frühere Kundendaten im Warehouse nachvollziehbar? |
+| [NorthRiver Goods · SQL](https://github.com/jescojoachimschnebel/NorthRiver-Goods) | Welche Vertriebsfragen lassen sich mit einem dimensionalen Modell beantworten? |
+| [Health Data Explorer · Python](https://github.com/jescojoachimschnebel/health-data-explorer) | Wie lassen sich 50.000 Datensätze auf Qualitätsprobleme prüfen? |
+| [Unicorn · PostgreSQL](https://github.com/jescojoachimschnebel/unicorn-sql-analysis) | Wie unterscheiden sich Umsatz und Profitabilität? |
+| [PeakFlow · Google Sheets](https://github.com/jescojoachimschnebel/PeakFlow-Umsatzanalyse-Q1-2025) | Wie entwickelte sich der Umsatz im ersten Quartal 2025? |
+| [Sales Dashboard 2024 · Power BI](https://github.com/jescojoachimschnebel/Sales-Dashboard-2024) | Wie lässt sich die Vertriebsentwicklung im Dashboard verfolgen? |
+
 ## Ausgewählte Projekte
 
 ### 1. NorthRiver Goods – Warehouse Analytics
