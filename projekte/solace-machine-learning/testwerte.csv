@@ -1,0 +1,4 @@
+modell,schwelle,tn,fp,fn,tp
+Mehrheitsklasse,,87,0,13,0
+Logistische Regression,0.50,81,6,10,3
+Logistische Regression,0.12,62,25,4,9
