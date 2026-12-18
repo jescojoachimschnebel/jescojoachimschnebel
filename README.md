@@ -27,9 +27,9 @@ Mein Ziel ist es, Daten in verständliche Analysen und fundierte Entscheidungsgr
 
 | Projekt | Fragestellung |
 |---|---|
-| [PeakFlow · Power BI](https://github.com/jescojoachimschnebel/jescojoachimschnebel/tree/main/projekte/peakflow-power-bi) | Wie stimmen 305 Bestellungen und 321.150 USD Umsatz mit den Quelldaten überein? |
-| [Solace Health · Machine Learning](https://github.com/jescojoachimschnebel/jescojoachimschnebel/tree/main/projekte/solace-machine-learning) | Wie verändert die Entscheidungsschwelle das Verhältnis von erkannten Ausfällen zu Fehlalarmen? |
-| [Solace Health · Statistik und A/B-Test](https://github.com/jescojoachimschnebel/solace-health-statistics-portfolio) | Wie lässt sich die Wirkung einer SMS-Erinnerung testen? |
+| [09 · PeakFlow · Power BI](https://github.com/jescojoachimschnebel/PeakFlow-Advanced-Power-BI) | Wie stimmen 305 Bestellungen und 321.150 USD Umsatz mit den Quelldaten überein? |
+| [10 · Solace Health · Machine Learning](https://github.com/jescojoachimschnebel/jescojoachimschnebel/tree/main/projekte/solace-machine-learning) | Wie verändert die Entscheidungsschwelle das Verhältnis von erkannten Ausfällen zu Fehlalarmen? |
+| [07 · Solace Health · Statistik und A/B-Test](https://github.com/jescojoachimschnebel/solace-health-statistics-portfolio) | Wie lässt sich die Wirkung einer SMS-Erinnerung testen? |
 | [BrewFlow Coffee Co. · ETL](https://github.com/jescojoachimschnebel/BrewFlow-Coffee-Co) | Wie bleiben frühere Kundendaten im Warehouse nachvollziehbar? |
 | [NorthRiver Goods · SQL](https://github.com/jescojoachimschnebel/NorthRiver-Goods) | Welche Vertriebsfragen lassen sich mit einem dimensionalen Modell beantworten? |
 | [Health Data Explorer · Python](https://github.com/jescojoachimschnebel/health-data-explorer) | Wie lassen sich 50.000 Datensätze auf Qualitätsprobleme prüfen? |
