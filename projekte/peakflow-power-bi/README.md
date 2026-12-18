@@ -1,4 +1,6 @@
-# PeakFlow | Vertriebsanalyse und KPI-Validierung in Power BI
+# 09 · PeakFlow | Vertriebsanalyse und KPI-Validierung in Power BI
+
+**[Vollständiges Projekt auf GitHub](https://github.com/jescojoachimschnebel/PeakFlow-Advanced-Power-BI)** · [DAX-Beispiele](https://github.com/jescojoachimschnebel/PeakFlow-Advanced-Power-BI/blob/main/Kennzahlen.md) · [Prüfprotokoll](https://github.com/jescojoachimschnebel/PeakFlow-Advanced-Power-BI/blob/main/Validierung.md)
 
 **305 Bestellungen · 321.150 USD Umsatz · 530 verkaufte Artikel**  
 Power Query · Datenmodellierung · DAX · Performance Analyzer
