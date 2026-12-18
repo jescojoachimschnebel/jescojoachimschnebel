@@ -34,7 +34,7 @@ Mein Ziel ist es, Daten in verständliche Analysen und fundierte Entscheidungsgr
 | [NorthRiver Goods · SQL](https://github.com/jescojoachimschnebel/NorthRiver-Goods) | Welche Vertriebsfragen lassen sich mit einem dimensionalen Modell beantworten? |
 | [BrewFlow Coffee Co. · ETL](https://github.com/jescojoachimschnebel/BrewFlow-Coffee-Co) | Wie bleiben frühere Kundendaten im Warehouse nachvollziehbar? |
 | [Solace Health · Statistik und A/B-Test](https://github.com/jescojoachimschnebel/solace-health-statistics-portfolio) | Wie lässt sich die Wirkung einer SMS-Erinnerung testen? |
-| [PeakFlow · Power BI](https://github.com/jescojoachimschnebel/PeakFlow-Advanced-Power-BI) | Wie lassen sich Bestellzahl und Umsatz in Power BI mit den Quelldaten abgleichen? |
+| [PeakFlow · Advanced Power BI](https://github.com/jescojoachimschnebel/PeakFlow-Advanced-Power-BI) | Wie lassen sich Bestellzahl und Umsatz in Power BI mit den Quelldaten abgleichen? |
 | [Solace Health · Machine Learning](https://github.com/jescojoachimschnebel/jescojoachimschnebel/tree/main/projekte/solace-machine-learning) | Wie verändert die Entscheidungsschwelle das Verhältnis von erkannten Ausfällen zu Fehlalarmen? |
 
 ## Ausgewählte Projekte
